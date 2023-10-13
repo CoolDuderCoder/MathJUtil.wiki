@@ -17,14 +17,14 @@ Such As _`org.MathJUtil.Vectors`_ In There Are Vector Classes To Do Vector Opera
 
 Heres A Code Example
 
-     import org.MathJUtil.Vectors.Vector2f;
+    import org.MathJUtil.Vectors.Vector2f;
 
-     public static void main(String[] args)
-     {
-          Vector2f vec2 = new Vector2f(0, 0);
-          Vector2f.add(vec2, 1);
-          System.out.println(Vector2f.toString(vec2));
-     }
+    public static void main(String[] args)
+    {
+         Vector2f vec2 = new Vector2f(0, 0);
+         Vector2f.add(vec2, 1);
+         System.out.println(Vector2f.toString(vec2));
+    }
 
 output `(1, 1)`
 
