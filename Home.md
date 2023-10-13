@@ -17,7 +17,7 @@ Such As _`org.MathJUtil.Vectors`_ In There Are Vector Classes To Do Vector Opera
 
 Heres A Code Example
 
-    import org.MathJUtil.Vectors.Vector2f;
+     import org.MathJUtil.Vectors.Vector2f;
 
      public static void main(String[] args)
      {
