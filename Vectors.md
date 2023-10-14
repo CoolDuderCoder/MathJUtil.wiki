@@ -87,6 +87,36 @@ _`Vector2f org.MathJUtil.Vectors.Vector2f.clamp(Vector2f, Float, Float)`_
 
 This Function clamps the first vector passed in and the Floats being the min and max
 
+## set
+_`Vector2f org.MathJUtil.Vectors.Vector2f.set(Vector2f, Vector2f)`_
+
+This Function Sets A Vector2f to Another Vector2f
+
+## toString
+_`Vector2f org.MathJUtil.Vectors.Vector2f.String(Vector2f)`_
+
+This Function Takes The Vector2f Here And Turns It Into String form
+
+## setX
+_`void org.MathJUtil.Vectors.Vector2f.setX(Float)`_
+
+Sets The X Component Of The Vector
+
+## getX
+_`Float org.MathJUtil.Vectors.Vector2f.getX()`_
+
+Gets The X Component Of The Vector
+
+## setY
+_`void org.MathJUtil.Vectors.Vector2f.setY(Float)`_
+
+Sets The Y Component Of The Vector
+
+## getY
+_`Float org.MathJUtil.Vectors.Vector2f.getY()`_
+
+Gets The Y Componet Of The Vector
+
 # Vector2i
 
 # Vector3f
