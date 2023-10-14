@@ -4,6 +4,7 @@ _**THIS IS A JAVA PROJECT! DO NOT DISTRIBUTE LICENSE: EPL-2.0**_
 
 _**THIS WIKI IS UPDATED TO BUILD MATHJUTIL 0.0.4-BETA**_
 
+[LICENSE](https://github.com/CoolDuderCoder/MathJUtil/blob/main/LICENSE)
 
 ## How To Do Math With MathJUtil
 Well Most Standard Math Operations With Be In _`org.MathJUtil`_
