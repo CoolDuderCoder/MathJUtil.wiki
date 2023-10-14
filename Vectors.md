@@ -25,7 +25,7 @@ _`Vector2f org.MathJUtil.Vectors.Vector2f.length(Vector2f)`_
 ## rotate
 _`Vector2f org.MathJUtil.Vectors.Vector2f.rotate(Vector2f, Angle)`_
 
-rotates the vector passed in and rotates it by the Angle
+rotates the vector passed in and rotates it by the [Angle](https://github.com/CoolDuderCoder/MathJUtil/wiki/Angle)
 
 # Vector2i
 
