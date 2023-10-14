@@ -22,7 +22,7 @@ Heres A Code Example
     public static void main(String[] args)
     {
          Vector2f vec2 = new Vector2f(0, 0);
-         Vector2f.add(vec2, 1);
+         Vector2f.set(vec2, Vector2f.add(vec2, 1));
          System.out.println(Vector2f.toString(vec2));
     }
 
