@@ -2,7 +2,7 @@
 
 _**THIS IS A JAVA PROJECT! DO NOT DISTRIBUTE LICENSE: EPL-2.0**_
 
-_**THIS WIKI IS UPDATED TO BUILD MATHJUTIL 0.0.4-BETA**_
+_**THIS WIKI IS UPDATED TO BUILD MATHJUTIL 0.0.5**_
 
 [LICENSE](https://github.com/CoolDuderCoder/MathJUtil/blob/main/LICENSE)
 
@@ -34,3 +34,4 @@ output `(1, 1)`
 
 
 ## New Features ?
+_`Range`_
